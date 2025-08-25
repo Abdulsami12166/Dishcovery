@@ -1,0 +1,217 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #F5F5DC;
+    color: #333333;
+}
+
+header nav {
+    background: linear-gradient(135deg, #8B5E3C, #4B3621);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #F5F5DC;
+}
+
+header nav h1 {
+    font-size: 60px;
+    font-weight: 550;
+    margin-bottom: 15px;
+}
+
+header nav form {
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 5px;
+    border-radius: 15px;
+}
+
+form input {
+    width: 100%;
+    padding: 5px;
+    border: none;
+    border-radius: 30px ;
+    outline :#e68900;
+    font-size: 20px;
+}
+
+form button {
+    padding: 10px 15px;
+    margin: 6px;
+    border: none;
+    background-color: #ff9800;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 30px;
+}
+
+form button:hover {
+    background-color: #e68900;
+}
+
+.recipe {
+    text-align: center;
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 90%;
+    margin: 20px auto;
+    padding: 20px;
+    justify-content: center;
+}
+
+@media screen and (max-width: 768px) {
+    .recipe {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+}
+
+.reci {
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    padding: 15px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.reci:hover {
+    transform: scale(1.05);
+}
+
+.reci img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.reci h3 {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.reci button {
+    background-color: #ff9800;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin-top: 10px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.reci button:hover {
+    background-color: #e68900;
+}
+
+.recipe-popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+}
+
+.recipe-content {
+    background: radial-gradient(circle, rgba(240, 237, 221, 100) 100%, rgba(0, 0, 0, 0) 150%);
+    padding: 20px;
+    border-radius: 15px;
+    width: 40%;
+    max-width: 400px;
+    max-height: 70vh;
+    overflow-y: auto;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 24px;
+    cursor: pointer;
+    color: white;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 5px 10px;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.close-btn:hover {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.recipe-content::-webkit-scrollbar {
+    width: 8px;
+}
+
+.recipe-content::-webkit-scrollbar-thumb {
+    background: #4B3621;
+    border-radius: 10px;
+}
+
+.recipe-content h2 {
+    color: #4B3621;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.recipe-content img {
+    width: 100%;
+    max-height: 200px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.recipe-content p {
+    font-size: 14px;
+    color: #635959;
+    text-align: left;
+    margin-bottom: 10px;
+    padding: 0 10px;
+}
+
+form input{
+    width: 140%;
+    height: 50px;
+    align-items: center;
+    margin: 19px;
+    border-radius: 15px;
+    font-style: italic;
+    color: gold;
+    font-weight: 600;
+}
+form button{
+    height: 50px;
+    margin: 19px;
+    display: flex;
+    align-items: center;
+}
+form{
+    width: 100%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    margin: -10px;
+}
+input::placeholder {
+    opacity: 0.4; 
+}
+
